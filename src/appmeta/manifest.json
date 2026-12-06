@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.shjmy.kerbside",
+  "name": "Kerbside",
+  "version": "0.1.0",
+  "api_version": "27.14.0",
+  "description": "Which bin goes out tonight: the bar glows in its colour the evening before collection",
+  "author": "shjmy"
+}
