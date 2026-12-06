@@ -1,0 +1,6 @@
+{
+  "category": "smart-home",
+  "short_description": "Which bin goes out tonight: the evening before collection the bar glows in that bin's colour until they're out.",
+  "description": "@CATALOG.md",
+  "changelog": "First release. Up to four bins, each repeating every 1 to 4 weeks from one known date. Pixel wheelie bins in their own colours show the next collection; from the reminder time the evening before, the strip breathes in each bin's colour with a soft chime every 30 minutes (quiet from 22:00 to 07:00) until Start says the bins are out. Wheel to look ahead, OK to move a collection for a holiday week, a back screen with the next five collections, and a demo street with zero setup. Fully offline."
+}
