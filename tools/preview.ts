@@ -36,7 +36,7 @@ function chunk(type: string, data: Buffer): Buffer {
   return Buffer.concat([len, td, crc]);
 }
 
-function png(w: number, h: number, rgb: Uint8Array): Buffer {
+export function png(w: number, h: number, rgb: Uint8Array): Buffer {
   const raw = Buffer.alloc((w * 3 + 1) * h);
   for (let y = 0; y < h; y++) Buffer.from(rgb.buffer, y * w * 3, w * 3).copy(raw, y * (w * 3 + 1) + 1);
   const ihdr = Buffer.alloc(13);
@@ -133,4 +133,4 @@ function main(): void {
   console.log(`wrote ${out}`);
 }
 
-main();
+if (process.argv[1]?.endsWith("preview.ts")) main();

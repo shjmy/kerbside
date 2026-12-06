@@ -14,7 +14,8 @@
     "app:run": "busy-cli app run",
     "app:stop": "busy-cli app stop",
     "preview": "node --experimental-strip-types --no-warnings tools/preview.ts preview.png",
-    "sounds": "python3 tools/make-sounds.py"
+    "sounds": "python3 tools/make-sounds.py",
+    "icons": "node --experimental-strip-types --no-warnings tools/make-icons.ts"
   },
   "engines": {
     "node": ">=24 <26"
