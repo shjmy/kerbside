@@ -1,0 +1,192 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "bin1_name": {
+      "type": "string",
+      "label": "Bin 1: name",
+      "default": "Rubbish",
+      "max_length": 16
+    },
+    "bin1_color": {
+      "type": "color",
+      "label": "Bin 1: colour (the bar glows in it)",
+      "default": "#8C96A0"
+    },
+    "bin1_every": {
+      "type": "enum",
+      "label": "Bin 1: collected",
+      "default": "2",
+      "options": [
+        {
+          "value": "off",
+          "label": "Not used"
+        },
+        {
+          "value": "1",
+          "label": "Every week"
+        },
+        {
+          "value": "2",
+          "label": "Every 2 weeks"
+        },
+        {
+          "value": "3",
+          "label": "Every 3 weeks"
+        },
+        {
+          "value": "4",
+          "label": "Every 4 weeks"
+        }
+      ]
+    },
+    "bin1_date": {
+      "type": "string",
+      "label": "Bin 1: date of any one collection, YYYY-MM-DD (e.g. next Thursday's)",
+      "default": "",
+      "max_length": 10
+    },
+    "bin2_name": {
+      "type": "string",
+      "label": "Bin 2: name",
+      "default": "Recycling",
+      "max_length": 16
+    },
+    "bin2_color": {
+      "type": "color",
+      "label": "Bin 2: colour (the bar glows in it)",
+      "default": "#1E78FF"
+    },
+    "bin2_every": {
+      "type": "enum",
+      "label": "Bin 2: collected",
+      "default": "2",
+      "options": [
+        {
+          "value": "off",
+          "label": "Not used"
+        },
+        {
+          "value": "1",
+          "label": "Every week"
+        },
+        {
+          "value": "2",
+          "label": "Every 2 weeks"
+        },
+        {
+          "value": "3",
+          "label": "Every 3 weeks"
+        },
+        {
+          "value": "4",
+          "label": "Every 4 weeks"
+        }
+      ]
+    },
+    "bin2_date": {
+      "type": "string",
+      "label": "Bin 2: date of any one collection, YYYY-MM-DD (e.g. next Thursday's)",
+      "default": "",
+      "max_length": 10
+    },
+    "bin3_name": {
+      "type": "string",
+      "label": "Bin 3: name",
+      "default": "Garden",
+      "max_length": 16
+    },
+    "bin3_color": {
+      "type": "color",
+      "label": "Bin 3: colour (the bar glows in it)",
+      "default": "#2DC83C"
+    },
+    "bin3_every": {
+      "type": "enum",
+      "label": "Bin 3: collected",
+      "default": "4",
+      "options": [
+        {
+          "value": "off",
+          "label": "Not used"
+        },
+        {
+          "value": "1",
+          "label": "Every week"
+        },
+        {
+          "value": "2",
+          "label": "Every 2 weeks"
+        },
+        {
+          "value": "3",
+          "label": "Every 3 weeks"
+        },
+        {
+          "value": "4",
+          "label": "Every 4 weeks"
+        }
+      ]
+    },
+    "bin3_date": {
+      "type": "string",
+      "label": "Bin 3: date of any one collection, YYYY-MM-DD (e.g. next Thursday's)",
+      "default": "",
+      "max_length": 10
+    },
+    "bin4_name": {
+      "type": "string",
+      "label": "Bin 4: name",
+      "default": "Glass",
+      "max_length": 16
+    },
+    "bin4_color": {
+      "type": "color",
+      "label": "Bin 4: colour (the bar glows in it)",
+      "default": "#B450FF"
+    },
+    "bin4_every": {
+      "type": "enum",
+      "label": "Bin 4: collected",
+      "default": "off",
+      "options": [
+        {
+          "value": "off",
+          "label": "Not used"
+        },
+        {
+          "value": "1",
+          "label": "Every week"
+        },
+        {
+          "value": "2",
+          "label": "Every 2 weeks"
+        },
+        {
+          "value": "3",
+          "label": "Every 3 weeks"
+        },
+        {
+          "value": "4",
+          "label": "Every 4 weeks"
+        }
+      ]
+    },
+    "bin4_date": {
+      "type": "string",
+      "label": "Bin 4: date of any one collection, YYYY-MM-DD (e.g. next Thursday's)",
+      "default": "",
+      "max_length": 10
+    },
+    "remind_at": {
+      "type": "time",
+      "label": "Glow from this time, the evening before",
+      "default": "18:00"
+    },
+    "sound": {
+      "type": "boolean",
+      "label": "Chime at bin time, and every 30 minutes until the bins are out (not 22:00 to 07:00)",
+      "default": true
+    }
+  }
+}
